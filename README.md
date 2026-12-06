@@ -1,33 +1,40 @@
-# Chief
+# Oi, eu sou o Chief 👋
 
-Gosto de transformar ideias em experiências para a web. Me interesso por interfaces limpas, movimento com propósito e detalhes que deixam o uso mais divertido.
+Gosto de criar coisas para a web e entender o caminho inteiro: da tela que a pessoa usa até os dados que fazem tudo funcionar. Curto interfaces bem cuidadas, código claro e aquele último ajuste que deixa a experiência mais gostosa.
 
-## O que estou construindo
+### Tecnologias que uso
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/dannzyys/rota-brasil"><img src="https://raw.githubusercontent.com/dannzyys/rota-brasil/main/imagens/inicio.jpg" alt="Tela inicial do Rota Brasil" width="420"></a><br>
-      <strong>Rota Brasil</strong><br>
-      Um quiz para descobrir o quanto você conhece a geografia e a cultura do Brasil. TypeScript, Vite e 123 perguntas.<br>
-      <a href="https://rota-brasil-quiz.vercel.app/">Jogar</a> · <a href="https://github.com/dannzyys/rota-brasil">Ver código</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/dannzyys/clinica-avelar-demo"><img src="https://raw.githubusercontent.com/dannzyys/clinica-avelar-demo/main/docs/preview/desktop.jpg" alt="Página inicial da demo Clínica Avelar" width="420"></a><br>
-      <strong>Clínica Avelar · demo</strong><br>
-      Uma experiência de portfólio com visual editorial, animações e navegação responsiva. React e TypeScript.<br>
-      <a href="https://github.com/dannzyys/clinica-avelar-demo">Ver projeto</a>
-    </td>
-  </tr>
-</table>
+**Interface**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="22" height="22" alt=""> TypeScript &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="22" height="22" alt=""> JavaScript &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="22" height="22" alt=""> React &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="22" height="22" alt=""> CSS &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="22" height="22" alt=""> Vite
+</p>
+
+**Servidor e dados**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="22" height="22" alt=""> PHP &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="22" height="22" alt=""> PostgreSQL &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="22" height="22" alt=""> MySQL &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="22" height="22" alt=""> Redis
+</p>
+
+**Ambiente e ferramentas**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="22" height="22" alt=""> Ubuntu &nbsp; · &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="22" height="22" alt=""> Git
+</p>
 
 <details>
-  <summary>Um pouco mais sobre mim</summary>
+  <summary><strong>Um pouco mais sobre mim</strong></summary>
 
-Aprendo construindo. Gosto de testar ideias, ajustar os detalhes e ver uma interface ganhar vida no navegador. Por aqui você vai encontrar jogos, experiências visuais e projetos que exploram a relação entre design e código.
-
-**Ferramentas que uso** · TypeScript · React · Vite · CSS · Vercel
+Aprendo fazendo. Gosto de colocar uma ideia no ar, usar de verdade e voltar para melhorar o que ainda não ficou bom. Às vezes começo pelo visual; outras, pelo banco de dados. O legal é ver as peças se encaixarem.
 
 </details>
 
-Se algo chamar sua atenção, pode abrir uma issue ou contribuir com um pull request.
+Se algum projeto te interessar, fica à vontade para abrir uma issue ou mandar um pull request.
