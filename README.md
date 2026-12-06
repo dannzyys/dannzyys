@@ -1,6 +1,6 @@
 # Chief 👋
 
-Gosto de fazer projetos para a web. Cuido da interface, mexo no banco e no servidor, e vou aprendendo enquanto coloco as ideias no ar.
+Gosto de fazer sites e sistemas. Mexo com interface, PHP, banco de dados e servidor. Aqui compartilho os projetos que faço.
 
 ### Tecnologias que uso
 
