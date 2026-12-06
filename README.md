@@ -1,6 +1,6 @@
-# Oi, eu sou o Chief 👋
+# Chief 👋
 
-Gosto de criar coisas para a web e entender o caminho inteiro: da tela que a pessoa usa até os dados que fazem tudo funcionar. Curto interfaces bem cuidadas, código claro e aquele último ajuste que deixa a experiência mais gostosa.
+Gosto de fazer projetos para a web. Cuido da interface, mexo no banco e no servidor, e vou aprendendo enquanto coloco as ideias no ar.
 
 ### Tecnologias que uso
 
@@ -31,10 +31,8 @@ Gosto de criar coisas para a web e entender o caminho inteiro: da tela que a pes
 </p>
 
 <details>
-  <summary><strong>Um pouco mais sobre mim</strong></summary>
+  <summary><strong>Mais sobre mim</strong></summary>
 
-Aprendo fazendo. Gosto de colocar uma ideia no ar, usar de verdade e voltar para melhorar o que ainda não ficou bom. Às vezes começo pelo visual; outras, pelo banco de dados. O legal é ver as peças se encaixarem.
+Gosto de começar pequeno, testar no navegador e voltar para arrumar o que não ficou bom. É assim que aprendo mais.
 
 </details>
-
-Se algum projeto te interessar, fica à vontade para abrir uma issue ou mandar um pull request.
